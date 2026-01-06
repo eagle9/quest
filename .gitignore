@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Project specific
+*.pth
+*.log
+*.png
+.cursor/
+terminals/
+
